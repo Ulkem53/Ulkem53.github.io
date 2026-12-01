@@ -19,7 +19,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 |:---:|-------|--------------|:----:|
 | 1 | Git Introduction | My first repository, commits and pushes | [view](https://github.com/ulkem53/ulkem53.github.io/tree/main/labs/lab01-git-introduction) |
 | 2 | Functions & Arrays | C++ functions working on arrays ||
-| 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/ulkem53/ulkem53.github.io/tree/main/labs/lab03-complexity-analysis) |
+| 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/ulkem53/Ulkem53.github.io/tree/main/Labs/LAB3_Complexity_Analysis) |
 | 4 | Array List | A dynamic array list: insert, remove, search ||
 | 5 | Linked List | Singly linked list: inserts, delete, deep copy ||
 | 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/ulkem53/ulkem53.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
